@@ -10,4 +10,10 @@ sealed class Routes(val route: String) {
     object Procedures : Routes("procedures")
     object Help : Routes("help")
     object Profile : Routes("profile")
+
+    object Splash : Routes("splash")
+
+    object Welcome : Routes("welcome")
+
+    object Register : Routes("register")
 }
